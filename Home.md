@@ -16,3 +16,9 @@ Welcome to the tasmota-template wiki!
 ```
 {"NAME":"XS-SSA05-Ali01","GPIO":[57,255,255,131,255,133,0,0,21,17,255,255,255],"FLAG":1,"BASE":18}
 ```
+
+## Choifoo
+* Ali-Express
+```
+{"NAME":"Choifoo-Socket","GPIO":[0,0,0,0,157,0,0,0,21,0,0,0,0],"FLAG":0,"BASE":18}
+```
