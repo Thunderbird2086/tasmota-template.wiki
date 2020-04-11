@@ -1,5 +1,11 @@
 Welcome to the tasmota-template wiki!
 
+## Notes
+[Configuring unknown devices](https://tasmota.github.io/docs/Configuration-Procedure-for-New-Devices/)
+* MQTT : don't forget to announce new device added
+```
+SetOption19 1
+```
 
 ## XS-SSA01
 * Ali-Express
