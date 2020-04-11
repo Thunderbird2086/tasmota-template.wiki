@@ -1,5 +1,6 @@
 Welcome to the tasmota-template wiki!
 
+# List of devices
 ## XS-SSA01
 * Ali-Express
 ```
@@ -22,7 +23,7 @@ Welcome to the tasmota-template wiki!
 {"NAME":"Choifoo-Socket","GPIO":[0,0,0,0,157,0,0,0,21,0,0,0,0],"FLAG":0,"BASE":18}
 ```
 
-## Notes
+# Notes
 [Configuring unknown devices](https://tasmota.github.io/docs/Configuration-Procedure-for-New-Devices/)
 * MQTT : don't forget to announce new device added
 ```
